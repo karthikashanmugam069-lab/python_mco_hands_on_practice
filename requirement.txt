@@ -1,0 +1,4 @@
+numpy
+fastmcp
+sympy
+scipy
